@@ -12,6 +12,8 @@
 
 **[bearing-vibration-agent](https://github.com/Shay2208/bearing-vibration-agent)** — 轴承故障诊断的 Agent 工作台原型：MCP 工具做信号分析，RAG 检索判据条款，LangGraph 编排流程，最终生成可追溯的诊断报告。
 
+**[dsh-windows-notify](https://github.com/Shay2208/dsh-windows-notify)** — DeepSeek Harness 的 Windows 右下角提醒插件：任务结束、阻塞或需要确认时弹一张卡片；DSH 在前台不打扰，全屏 / 演示 / 锁屏时暂缓，只提醒用户自己发起的回合。MIT，29 个回归场景。
+
 ## 科研项目
 
 **[HFGAD-Gaze-Estimation](https://github.com/Shay2208/HFGAD-Gaze-Estimation)** — 视线估计论文的官方代码（Algorithms 2025）。提出轻量级层级细粒度注意力解码器，把浅层保留的瞳孔、虹膜细节融进深层特征；在 Gaze360 / ETH-XGaze / MPIIFaceGaze 上误差分别为 10.46° / 3.88° / 7.02°。
