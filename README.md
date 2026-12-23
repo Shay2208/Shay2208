@@ -6,6 +6,8 @@
 
 ## 工程项目
 
+**[tax-invoice-bot](https://github.com/Shay2208/tax-invoice-bot)** — 电子税务局自动开票机器人：群里的开票申请 → 按主体自动登录 → 填票 → 财务复核 → 开票 → 票面文件发回群并同步台账。主要难点在强风控站点的点选验证码与登录限速，35 张离线评测等效通过率 94.4%，真机放行 10/10 零误点。
+
 **[ai-contract-reviewer](https://github.com/Shay2208/ai-contract-reviewer)** — 飞书审批流里的合同预审机器人。审阅用印申请时自动读完整份合同，把带原文引用的风险结论写回审批评论；规则与模型双层审查，查不到原文依据的结论直接丢弃。目前在一家制造企业的日常审批里使用。
 
 **[ai-native-tools](https://github.com/Shay2208/ai-native-tools)** — 业务效率小工具合集。order-ad-report 把飞书表格里的订单和广告汇总成每日日报卡片；auto-publish 把邮箱投稿自动发布到头条号。两个都挂在计划任务上日常运行。
